@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.PeliculasKotlin" parent="Theme.Material3.DayNight">
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="windowActionBarOverlay">false</item>
+    </style>
+</resources>
